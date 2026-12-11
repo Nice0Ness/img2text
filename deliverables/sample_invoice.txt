@@ -1,0 +1,16 @@
+ACME SUPPLIES - INVOICE
+Invoice No: INV-2026-0142
+
+Date: 2026-01-15
+
+Customer: Dana Ruiz
+
+Item Qty Unit Total
+Widget A 12 $25.00 $300.00
+Widget B 5 $18.50 $92.50
+Service fee 1 $45.00 $45.00
+Subtotal: $437.50
+
+Tax (8%): $35.00
+Grand total: $472.50
+Payment due: 2026-02-14

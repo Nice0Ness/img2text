@@ -1,0 +1,15 @@
+{
+  "inputs": [
+    "sample_invoice.png"
+  ],
+  "pages": 1,
+  "lines": 42,
+  "mean_confidence": 93.0,
+  "low_confidence_lines": 1,
+  "lang": "eng",
+  "psm": 6,
+  "dpi": null,
+  "sha256": {
+    "sample_invoice.png": "a8e8a46323913b4ae2ad447662288ee991378f4a07313ffbaebb899e949c7922"
+  }
+}
